@@ -1,0 +1,15 @@
+{
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "devCommand": "next dev",
+  "installCommand": "npm install",
+  "env": {
+    "DOCX_API_KEY": "@docx_api_key"
+  },
+  "functions": {
+    "app/api/**": {
+      "maxDuration": 30,
+      "memory": 3008
+    }
+  }
+}
